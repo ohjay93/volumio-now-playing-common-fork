@@ -88,6 +88,8 @@ export interface NowPlayingScreenSettings {
   formatIconMonoColor?: string;
   formatIconSize?: string;
   formatIconMargin?: string;
+  formatResolutionBesideIcon?: boolean;
+  formatCodecIcon?: boolean;
 
   // Widgets: colors
   widgetColors?: 'default' | 'custom';
@@ -325,6 +327,8 @@ export const DefaultNowPlayingScreenSettings: CommonSettingsOf<NowPlayingScreenS
   formatIconMonoColor: '#CCCCCC',
   formatIconSize: '',
   formatIconMargin: '',
+  formatResolutionBesideIcon: false,
+  formatCodecIcon: false,
 
   // Widgets: colors
   widgetColors: 'default',

@@ -65,6 +65,8 @@ export interface NowPlayingScreenSettings {
     formatIconMonoColor?: string;
     formatIconSize?: string;
     formatIconMargin?: string;
+    formatResolutionBesideIcon?: boolean;
+    formatCodecIcon?: boolean;
     widgetColors?: 'default' | 'custom';
     widgetPrimaryColor?: string;
     widgetHighlightColor?: string;
