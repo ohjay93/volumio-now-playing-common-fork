@@ -91,6 +91,8 @@ export interface NowPlayingScreenSettings {
   formatIconMargin?: string;
   formatResolutionBesideIcon?: boolean;
   formatCodecIcon?: boolean;
+  // Moves the quality text (not the codec icon) down, or up when negative, e.g. '1px'
+  formatResolutionOffset?: string;
 
   // Widgets: colors
   widgetColors?: 'default' | 'custom';
@@ -331,6 +333,7 @@ export const DefaultNowPlayingScreenSettings: CommonSettingsOf<NowPlayingScreenS
   formatIconMargin: '',
   formatResolutionBesideIcon: false,
   formatCodecIcon: false,
+  formatResolutionOffset: '',
 
   // Widgets: colors
   widgetColors: 'default',

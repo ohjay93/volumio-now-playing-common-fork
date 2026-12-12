@@ -74,6 +74,7 @@ exports.DefaultNowPlayingScreenSettings = {
     formatIconMargin: '',
     formatResolutionBesideIcon: false,
     formatCodecIcon: false,
+    formatResolutionOffset: '',
     // Widgets: colors
     widgetColors: 'default',
     widgetPrimaryColor: '#CCCCCC',
