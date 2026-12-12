@@ -13,6 +13,7 @@ export interface NowPlayingScreenSettings {
     mediaInfoVisibility?: boolean;
     formatIconVisibility?: boolean;
     formatResolutionVisibility?: boolean;
+    formatResolutionBold?: boolean;
     fontStyles?: 'default' | 'custom';
     titleFontStyle?: string;
     artistFontStyle?: string;

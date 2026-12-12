@@ -10,6 +10,7 @@ exports.DefaultNowPlayingScreenSettings = {
     mediaInfoVisibility: true,
     formatIconVisibility: false,
     formatResolutionVisibility: false,
+    formatResolutionBold: false,
     // Track info: font styles
     fontStyles: 'default',
     titleFontStyle: '',

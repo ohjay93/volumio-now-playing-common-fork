@@ -18,6 +18,7 @@ export interface NowPlayingScreenSettings {
   mediaInfoVisibility?: boolean;
   formatIconVisibility?: boolean;
   formatResolutionVisibility?: boolean;
+  formatResolutionBold?: boolean;
 
   // Track info: font styles
   fontStyles?: 'default' | 'custom';
@@ -257,6 +258,7 @@ export const DefaultNowPlayingScreenSettings: CommonSettingsOf<NowPlayingScreenS
   mediaInfoVisibility: true,
   formatIconVisibility: false,
   formatResolutionVisibility: false,
+  formatResolutionBold: false,
 
   // Track info: font styles
   fontStyles: 'default',
